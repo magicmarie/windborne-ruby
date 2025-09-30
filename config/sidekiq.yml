@@ -1,0 +1,7 @@
+:queues:
+  - default
+
+:schedule:
+  fetch_balloons:
+    cron: "0 * * * *"   # every hour on the hour
+    class: "FetchBalloonsJob"
